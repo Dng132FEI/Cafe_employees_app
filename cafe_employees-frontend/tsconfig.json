@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "es2022", 
+    "module": "commonjs", 
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "sourceMap": true,
+    "typeRoots": ["./node_modules/@types", "./src/types"],
+    "declaration": true,
+    "emitDeclarationOnly": true,
+    "allowImportingTsExtensions": true,
+    "jsx": "react-jsx",
+    "types": ["jest", "node"] 
+  },
+  "include": [
+    "src/**/*.ts",
+    "src/pages/cafe-listing-page/cafe-listing-page.tsx", 
+    "src/pages/employee-details-page/employee-details-page.tsx", 
+    "src/pages/employee-listing-page/employee-listing-page.tsx", 
+    "src/pages/cafe-details-page/cafe-details-page.tsx"  
+, "src/pages/cafe-details-page/cafe-details-page.test.tsx"  ],
+  "exclude": [
+    "node_modules",
+    "**/*.spec.ts"
+  ]
+}

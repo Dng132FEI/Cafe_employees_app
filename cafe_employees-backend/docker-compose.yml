@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:16
+    container_name: cafe_employees_feidong
+    restart: always
+    environment:
+      POSTGRES_USER: default_usr_1
+      POSTGRES_PASSWORD: kafe_buckstar
+      POSTGRES_DB: cafe_employees_feidong
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+volumes:
+  pgdata:

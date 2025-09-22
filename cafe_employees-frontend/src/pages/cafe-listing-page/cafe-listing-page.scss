@@ -1,0 +1,30 @@
+.cafe-listing-page {
+    padding: 32px 40px 52px 40px;
+
+    &__img-container {
+        width: 120px;
+        max-height: 120px;
+    }
+
+    &__vertical-center-table-cell {
+        display: flex;
+        align-items: center;
+    }
+
+    &__table-container {
+        max-width: 1480px;
+    }
+
+    &__button-container {
+        display: flex;
+        gap: 12px;
+        margin-bottom: 20px;
+        align-items: flex-end;
+    }
+}
+
+span[id^="cell-logo-"] {
+    padding: 12px 0;
+    display: flex;
+    align-items: center;
+}

@@ -1,0 +1,14 @@
+.cafe-employees-app {
+  text-align: center;
+
+  &__page-area {
+    &--drawer-closed {
+      padding-left: 92px;
+    }
+
+    &--drawer-open {
+      padding-left: 232px;
+    }
+
+  }
+}
