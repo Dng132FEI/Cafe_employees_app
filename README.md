@@ -218,17 +218,17 @@ Backend will run on the port number specified in BACKEND_PORT variale of .env (s
 
 ```json
 {
-    status: 200,
-    message: "SUCCESS",
-    data: {
-        cafeId: "6a595149-1f79-4596-8492-121805078d87",
-        name: "Fab Chong",
-        email: "fabianchong@yahoo.com",
-        phoneNumber: "98092123",
-        gender: "M",
-        cafe: "TripleShot",
-        cafeId: "c03cbf55-1499-46ba-9ba1-c603f030fb6e"
-    ]
+  "status": 200,
+  "message": "SUCCESS",
+  "data": {
+    "cafeId": "6a595149-1f79-4596-8492-121805078d87",
+    "name": "Fab Chong",
+    "email": "fabianchong@yahoo.com",
+    "phoneNumber": "98092123",
+    "gender": "M",
+    "cafe": "TripleShot",
+    "cafeId": "c03cbf55-1499-46ba-9ba1-c603f030fb6e"
+  }
 }
 ```
 
@@ -236,17 +236,17 @@ Backend will run on the port number specified in BACKEND_PORT variale of .env (s
 
 ```json
 {
-    status: 200,
-    message: "SUCCESS",
-    data: {
-        cafeId: "6a595149-1f79-4596-8492-121805078d87",
-        name: "Fab Chong",
-        email: "fabianchong@yahoo.com",
-        phoneNumber: "98092123",
-        gender: "M",
-        cafe: "TripleShot",
-        cafeId: "c03cbf55-1499-46ba-9ba1-c603f030fb6e"
-    ]
+  "status": 200,
+  "message": "SUCCESS",
+  "data": {
+    "cafeId": "6a595149-1f79-4596-8492-121805078d87",
+    "name": "Fab Chong",
+    "email": "fabianchong@yahoo.com",
+    "phoneNumber": "98092123",
+    "gender": "M",
+    "cafe": "TripleShot",
+    "cafeId": "c03cbf55-1499-46ba-9ba1-c603f030fb6e"
+  }
 }
 ```
 
